@@ -1,11 +1,11 @@
 
 const allatok = [
-    { nev: "Bodri", fajta: "Golden Retriever", tipus: "kutya", kor: 2, kep: "" },
-    { nev: "Morzsi", fajta: "Tacskó", tipus: "kutya", kor: 4, kep: "" },
+    { nev: "Mackó", fajta: "Golden Retriever", tipus: "kutya", kor: 5, kep: "" },
+    { nev: "Kolbász", fajta: "Tacskó", tipus: "kutya", kor: 4, kep: "" },
     { nev: "Luna", fajta: "Perzsa macska", tipus: "macska", kor: 3, kep: "" },
     { nev: "Mici", fajta: "Brit rövidszőrű", tipus: "macska", kor: 1, kep: "" },
     { nev: "Max", fajta: "Német juhászkutya", tipus: "kutya", kor: 5, kep: "" },
-    { nev: "Cirmi", fajta: "Házi macska", tipus: "macska", kor: 2, kep: "" }
+    { nev: "Gyökér", fajta: "Házi macska", tipus: "macska", kor: 2, kep: "" }
 ];
 
 const tippek = [
