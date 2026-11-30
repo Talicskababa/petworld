@@ -1,0 +1,191 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #333;
+}
+
+header {
+    background-color: #536b4f;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #e8d6a8;
+}
+
+.bemutato {
+    background-color: #dce5d4;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.bemutato h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+    color: #40553d;
+}
+
+.bemutato p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+button {
+    background-color: #536b4f;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #40553d;
+}
+
+.tartalom {
+    padding: 50px 7%;
+    min-height: 65vh;
+}
+
+.tartalom h2 {
+    color: #40553d;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.allatok {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    justify-content: flex-start;
+    margin-top: 25px;
+}
+
+.kartya {
+    background-color: white;
+    width: 230px;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 15px;
+    box-shadow: 0 3px 10px #00000020;
+    transition: 0.3s;
+}
+
+.kartya:hover {
+    transform: translateY(-5px);
+}
+
+.kartya-kep {
+    height: 180px;
+    background-color: #e5e0d4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 75px;
+}
+
+.kartya h3 {
+    padding: 12px 15px 5px;
+    color: #536b4f;
+}
+
+.kartya p {
+    padding: 5px 15px;
+    color: #666;
+}
+
+#kereses {
+    width: 300px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.tipp {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    max-width: 700px;
+    box-shadow: 0 2px 6px #00000015;
+}
+
+.urlap {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin-top: 25px;
+}
+
+.urlap input,
+.urlap textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.urlap textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .bemutato h2 {
+        font-size: 27px;
+    }
+
+    .allatok {
+        justify-content: center;
+    }
+
+    #kereses {
+        width: 100%;
+    }
+}
