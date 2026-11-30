@@ -1,11 +1,11 @@
 
 const allatok = [
-    { nev: "Bodri", fajta: "Golden Retriever", tipus: "kutya", kor: 2, kep: "🐕" },
-    { nev: "Morzsi", fajta: "Tacskó", tipus: "kutya", kor: 4, kep: "🐶" },
-    { nev: "Luna", fajta: "Perzsa macska", tipus: "macska", kor: 3, kep: "🐱" },
-    { nev: "Mici", fajta: "Brit rövidszőrű", tipus: "macska", kor: 1, kep: "🐈" },
-    { nev: "Max", fajta: "Német juhászkutya", tipus: "kutya", kor: 5, kep: "🐕" },
-    { nev: "Cirmi", fajta: "Házi macska", tipus: "macska", kor: 2, kep: "🐈" }
+    { nev: "Bodri", fajta: "Golden Retriever", tipus: "kutya", kor: 2, kep: "" },
+    { nev: "Morzsi", fajta: "Tacskó", tipus: "kutya", kor: 4, kep: "" },
+    { nev: "Luna", fajta: "Perzsa macska", tipus: "macska", kor: 3, kep: "" },
+    { nev: "Mici", fajta: "Brit rövidszőrű", tipus: "macska", kor: 1, kep: "" },
+    { nev: "Max", fajta: "Német juhászkutya", tipus: "kutya", kor: 5, kep: "" },
+    { nev: "Cirmi", fajta: "Házi macska", tipus: "macska", kor: 2, kep: "" }
 ];
 
 const tippek = [
@@ -32,7 +32,6 @@ function megjelenit() {
             </nav>
         </header>
         <main id="tartalom"></main>
-        <footer>© 2026 PetWorld</footer>
     `;
 
     oldalValtas("fooldal");
@@ -103,9 +102,6 @@ function oldalValtas(ujOldal) {
         `;
     }
 }
-
-
-// MENÜ ÉS KERESÉS
 
 document.addEventListener("click", e => {
     if (e.target.dataset.oldal) {
