@@ -1,11 +1,47 @@
 
 const allatok = [
-    { nev: "Mackó", fajta: "Golden Retriever", tipus: "kutya", kor: 5, kep: "" },
-    { nev: "Kolbász", fajta: "Tacskó", tipus: "kutya", kor: 4, kep: "" },
-    { nev: "Luna", fajta: "Perzsa macska", tipus: "macska", kor: 3, kep: "" },
-    { nev: "Mici", fajta: "Brit rövidszőrű", tipus: "macska", kor: 1, kep: "" },
-    { nev: "Max", fajta: "Német juhászkutya", tipus: "kutya", kor: 5, kep: "" },
-    { nev: "Gyökér", fajta: "Házi macska", tipus: "macska", kor: 2, kep: "" }
+    {
+        nev: "Mackó",
+        fajta: "Golden Retriever",
+        tipus: "kutya",
+        kor: 5,
+        kep: ""
+    },
+    {
+        nev: "Kolbász",
+        fajta: "Tacskó",
+        tipus: "kutya",
+        kor: 4,
+        kep: ""
+    },
+    {
+        nev: "Luna",
+        fajta: "Perzsa macska",
+        tipus: "macska",
+        kor: 3,
+        kep: ""
+    },
+    {
+        nev: "Mici",
+        fajta: "Brit rövidszőrű",
+        tipus: "macska",
+        kor: 1,
+        kep: ""
+    },
+    {
+        nev: "Blondi",
+        fajta: "Német juhászkutya",
+        tipus: "kutya",
+        kor: 5,
+        kep: ""
+    },
+    {
+        nev: "Gyökér",
+        fajta: "Házi macska",
+        tipus: "macska",
+        kor: 2,
+        kep: ""
+    }
 ];
 
 const tippek = [
@@ -21,7 +57,7 @@ function megjelenit() {
 
     document.getElementById("oldal").innerHTML = `
         <header>
-            <h1>🐾 PetWorld</h1>
+            <h1>PetWorld</h1>
             <nav>
                 <a data-oldal="fooldal">Főoldal</a>
                 <a data-oldal="kutyak">Kutyák</a>
@@ -43,15 +79,44 @@ function oldalValtas(ujOldal) {
 
     let tartalom = document.getElementById("tartalom");
 
-    if (oldal === "fooldal") {
-        tartalom.innerHTML = `
-            <section class="bemutato">
-                <h2>Üdvözlünk a PetWorld oldalán!</h2>
-                <p>Ismerd meg a különböző állatokat!</p>
-            </section>
-        `;
-    }
+if (oldal === "fooldal") {
+    tartalom.innerHTML = `
+        <section class="bemutato">
+            <h2>Üdvözlünk a PetWorld oldalán!</h2>
+            <p>Ismerd meg a különböző állatokat, és találd meg új kedvencedet!</p>
+            <button onclick="oldalValtas('orokbefogadas')">
+                Örökbefogadható állatok
+            </button>
+        </section>
 
+        <section class="tartalom">
+            <h2>Miért jó választás a PetWorld?</h2>
+            <div class="info-dobozok">
+                <div class="info-doboz">
+                    <h3>Sokféle állat</h3>
+                    <p>Ismerd meg a különböző kutyafajtákat és macskákat!</p>
+                </div>
+
+                <div class="info-doboz">
+                    <h3>Örökbefogadás</h3>
+                    <p>Segíts egy gazdira váró állatnak szerető otthont találni!</p>
+                </div>
+
+                <div class="info-doboz">
+                    <h3>Gondoskodás</h3>
+                    <p>Tanulj meg mindent, amire kedvencednek szüksége lehet!</p>
+                </div>
+            </div>
+
+            <h2 class="alcim">Egy kis szeretet mindent megváltoztat!</h2>
+            <p class="leiras">
+                Az állatok hűséges társaink, akik rengeteg örömet hozhatnak
+                az életünkbe. Fontos, hogy megfelelő figyelmet, törődést
+                és biztonságos otthont biztosítsunk számukra.
+            </p>
+        </section>
+    `;
+}
     else if (oldal === "kutyak" || oldal === "macskak" || oldal === "orokbefogadas") {
         let tipus = oldal === "kutyak" ? "kutya" : "macska";
 
@@ -79,18 +144,48 @@ function oldalValtas(ujOldal) {
         `;
     }
 
-    else if (oldal === "gondozas") {
-        tartalom.innerHTML = `
-            <section class="tartalom">
-                <h2>Állatgondozási tanácsok</h2>
-                ${tippek.map(t => `<div class="tipp"><p>${t}</p></div>`).join("")}
-            </section>
-        `;
-    }
+else if (oldal === "gondozas") {
+    tartalom.innerHTML = `
+        <section class="tartalom">
+            <h2>Állatgondozási tanácsok</h2>
+            <p class="leiras">
+                A háziállatok gondozása felelősséggel jár.
+                Íme néhány fontos tanács, amivel boldogabbá
+                és egészségesebbé teheted kedvenced életét!
+            </p>
 
+            <div class="tippek">
+                <div class="tipp">
+                    <h3>🍖 Megfelelő táplálkozás</h3>
+                    <p>Biztosíts kedvencednek a korának és fajtájának megfelelő táplálékot, valamint mindig legyen előtte friss víz!</p>
+                </div>
+
+                <div class="tipp">
+                    <h3>🎾 Rendszeres mozgás</h3>
+                    <p>A kutyáknak szükségük van napi sétára és játékra. A macskáknak is fontos a rendszeres játék és aktivitás.</p>
+                </div>
+
+                <div class="tipp">
+                    <h3>🧼 Tisztaság és ápolás</h3>
+                    <p>Gondoskodj kedvenced bundájának, fogainak és környezetének megfelelő tisztán tartásáról!</p>
+                </div>
+
+                <div class="tipp">
+                    <h3>🩺 Állatorvosi vizsgálat</h3>
+                    <p>Ne feledkezz meg a szükséges oltásokról és a rendszeres állatorvosi ellenőrzésekről!</p>
+                </div>
+
+                <div class="tipp">
+                    <h3>❤️ Szeretet és figyelem</h3>
+                    <p>Tölts időt kedvenceddel, foglalkozz vele, és biztosíts számára biztonságos, szerető otthont!</p>
+                </div>
+            </div>
+        </section>
+    `;
+}
     else if (oldal === "kapcsolat") {
         tartalom.innerHTML = `
-            <section class="tartalom">
+            <section class="tartalom kapcsolat">
                 <h2>Kapcsolat</h2>
                 <form id="urlap" class="urlap">
                     <input type="text" placeholder="Neved" required>
