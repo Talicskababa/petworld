@@ -11,14 +11,112 @@ const allatok = [
         nev: "Kolbász",
         fajta: "Tacskó",
         tipus: "kutya",
+        kor: 1,
+        kep: "https://i.pinimg.com/474x/7a/7f/19/7a7f1956e96f23d04d09b13b581eb39a.jpg"
+    },
+    {
+        nev: "Blondi",
+        fajta: "Német juhászkutya",
+        tipus: "kutya",
+        kor: 5,
+        kep: ""
+    },
+    {
+        nev: "Bella",
+        fajta: "Labrador Retriver",
+        tipus: "kutya",
+        kor: 3,
+        kep: ""
+    },
+    {
+        nev: "Molly",
+        fajta: "Tacskó",
+        tipus: "kutya",
+        kor: 2,
+        kep: ""
+    },
+    {
+        nev: "Bruno",
+        fajta: "Francia bulldog",
+        tipus: "kutya",
+        kor: 1,
+        kep: ""
+    },
+    {
+        nev: "Skye",
+        fajta: "Szibériai husky",
+        tipus: "kutya",
+        kor: 2,
+        kep: ""
+    },
+    {
+        nev: "Rocky",
+        fajta: "Rottweiler",
+        tipus: "kutya",
         kor: 4,
         kep: ""
     },
     {
+        nev: "Charlie",
+        fajta: "Beagle",
+        tipus: "kutya",
+        kor: 2,
+        kep: ""
+    },
+    {
+        nev: "Daisy",
+        fajta: "Cavalier King Charles spániel",
+        tipus: "kutya",
+        kor: 3,
+        kep: ""
+    },
+    {
+        nev: "Spot",
+        fajta: "Dalmatapincser",
+        tipus: "kutya",
+        kor: 1,
+        kep: ""
+    },
+    {
         nev: "Luna",
-        fajta: "Perzsa macska",
+        fajta: "Border Collie",
+        tipus: "kutya",
+        kor: 2,
+        kep: ""
+    },
+    {
+        nev: "Cody",
+        fajta: "Házi macska",
         tipus: "macska",
         kor: 3,
+        kep: ""
+    },
+    {
+        nev: "Zack",
+        fajta: "Házi macska",
+        tipus: "macska",
+        kor: 3,
+        kep: ""
+    },
+    {
+        nev: "Willow",
+        fajta: "Házi macska",
+        tipus: "macska",
+        kor: 3,
+        kep: ""
+    },
+    {
+        nev: "Doug",
+        fajta: "Házi macska",
+        tipus: "macska",
+        kor: 2,
+        kep: ""
+    },
+    {
+        nev: "Ember (Princess)",
+        fajta: "Házi macska",
+        tipus: "macska",
+        kor: 1,
         kep: ""
     },
     {
@@ -29,19 +127,47 @@ const allatok = [
         kep: ""
     },
     {
-        nev: "Blondi",
-        fajta: "Német juhászkutya",
-        tipus: "kutya",
-        kor: 5,
-        kep: ""
-    },
-    {
         nev: "Gyökér",
         fajta: "Házi macska",
         tipus: "macska",
         kor: 2,
         kep: ""
-    }
+    },
+    {
+        nev: "Simba",
+        fajta: "Maine Coon",
+        tipus: "macska",
+        kor: 2,
+        kep: ""
+    },
+    {
+        nev: "Luna",
+        fajta: "Perzsa macska",
+        tipus: "macska",
+        kor: 3,
+        kep: ""
+    },
+    {
+        nev: "Nala",
+        fajta: "Bengáli macska",
+        tipus: "macska",
+        kor: 3,
+        kep: ""
+    },
+    {
+        nev: "Mimi",
+        fajta: "Sziámi macska",
+        tipus: "macska",
+        kor: 1,
+        kep: ""
+    },
+    {
+        nev: "Kókusz",
+        fajta: "Skót lólófülű",
+        tipus: "macska",
+        kor: 2,
+        kep: ""
+    },
 ];
 
 const tippek = [
@@ -133,7 +259,7 @@ if (oldal === "fooldal") {
                 <div class="allatok" id="lista">
                     ${lista.map(a => `
                         <div class="kartya">
-                            <div class="kartya-kep">${a.kep}</div>
+                            <div class="kartya-kep"><img src="${a.kep}"></div>
                             <h3>${a.nev}</h3>
                             <p>${a.fajta}</p>
                             <p>${a.kor} éves</p>
